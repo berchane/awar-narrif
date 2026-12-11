@@ -498,7 +498,17 @@ async function getRecommended(exclude = []) {
   if (counts.size === 0) throw Error('Aucune statistique de paquet disponible');
 
   let disponibles = packetsCache.filter(p => !exclude.map(Number).includes(Number(p.id)));
-  if (!disponibles.length) disponibles = [...packetsCache];
+  
+  if (!disponibles.length) {
+    // Tous les paquets ont été visités.
+    // On recommence un cycle sans reprendre immédiatement
+    // le dernier paquet sélectionné.
+    const dernierPaquet = Number(exclude[exclude.length - 1]);
+  
+    disponibles = packetsCache.filter(
+      p => Number(p.id) !== dernierPaquet
+    );
+  }
   disponibles.sort((a,b) => {
     const ca = counts.get(Number(a.id)) ?? 0;
     const cb = counts.get(Number(b.id)) ?? 0;
