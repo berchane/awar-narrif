@@ -1145,7 +1145,16 @@ async function newPacket(exclude=[]){
  try{await selectPacket(exclude);show('part')}catch(e){setSt(e.message,true);show('part')}
 }
 $('b-skip').onclick=()=>{if(idx>=sentences.length)newPacket([packet])};
-$('b-done').onclick=()=>newPacket([...new Set([...excluded,packet])]); // ne compte pas comme contribution
+let tourDepuis=null; // paquet sur lequel le tour précédent s'est terminé
+$('b-done').onclick=()=>{ // ne compte pas comme contribution
+ // Paquets déjà passés pendant ce tour ; le paquet actuel est placé en dernier.
+ let vus=[...new Set([...excluded.map(Number).filter(p=>p!==Number(packet)&&p!==tourDepuis),Number(packet)])];
+ tourDepuis=null;
+ // Quand tous les paquets ont été passés, on commence un nouveau tour :
+ // seul le paquet actuel est évité pour le choix suivant, puis il redevient disponible.
+ if(Array.isArray(packetsCache)&&packetsCache.length&&packetsCache.every(p=>vus.includes(Number(p.id)))){vus=[Number(packet)];tourDepuis=Number(packet)}
+ newPacket(vus);
+};
 $('t-next').onclick=()=>newPacket([packet]);
 $('t-later').onclick=()=>{idx=0;clips=[];show('home')};
 window.addEventListener('pagehide',()=>{if(stream)stream.getTracks().forEach(t=>t.stop())});
