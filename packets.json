@@ -86,13 +86,13 @@
 		"zimarmi chak th harchad",
 		"attas zogami wach azrigh",
 		"wa natta cha afrad dinni",
-		"ahouri yojar gha rhid amaqran"
+		"thafonast thaqqan mlih gha rhid"
     ]
   },
       {
     "id": 7,
     "sentences": [
-		"thafonast thaqqan mlih gha rhid",
+
 		"iwdan trajan amansi nworar",
 		"rouh kh yaffos nigh roh kh zarmad awma",
 		"ayathma rouhan rabhar idannad",
@@ -101,13 +101,14 @@
 		"thghori nzmana wadji am thghori nzman anni yaadoun",
 		"thghori nzmana thahwan attas",
 		"wanni yakhsan adighar ad yassans ifaq",
-		"ramrach nyida wadji am ramrach nazman"
+		"ramrach nyida wadji am ramrach nazman",
+		"thfoucht anhara",
     ]
   },
       {
     "id": 8,
     "sentences": [
-		"thfoucht anhara",
+		
 		"anira tchama thiwacha",
 		"wa attari cha di rhid",
 		"wa attah cha gha babach",
@@ -116,7 +117,8 @@
 		"zimarmi chak th harchad",
 		"attas zogami wach azrigh",
 		"wa natta cha afrad dinni",
-		"ahouri yojar gha rhid amaqran"
+		"ahouri yojar gha rhid amaqran",
+		"imahdan tnakkaran zich gha sbah",
     ]
   },
 
@@ -124,7 +126,7 @@
       {
     "id": 9,
     "sentences": [
-		"imahdan tnakkaran zich gha sbah",
+		
 		"idanad ofigh tmanyath di thaqbocht ino",
 		"rahmo yangha attas nyodan asoggasa",
 		"rahmo yajja iwdan snosan di barra",
@@ -134,13 +136,14 @@
 		"akkar assani atahad atachad",
 		"zimarmi rhada",
 		"rakhbara dajdi khafi"
+		"wanni waghas cha ghana",
     ]
   },
 	
   	{
     "id": 10,
-		    "sentences": [
-		"wanni waghas cha ghana",
+	"sentences": [
+		
 		"tharwa n otachma daysan rfoyon",
 		"izran nazman wadji am izran nyida",
 		"idorar narrif anagh chnan",
@@ -149,7 +152,8 @@
 		"aman hman",
 		"aman samdan attas",
 		"awid aghrom anach",
-		"thiwacha zich khak"
+		"thiwacha zich khak",
+		"nattas zich idannad"
     ]
   }
 ]
