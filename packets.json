@@ -47,64 +47,109 @@
   {
     "id": 4,
     "sentences": [
-		"zi rabda nachin ammo",
-		"assoq ikharraf zich",
-		"nfaq zich nhara",
-		"thazammit ag watay",
-		"wa attaja cha rhaq annach",
-		"anah an ssara alhosima",
-		"zid akidi thachad",
-		"zag fos ghar o fos",
-		"wa charrah cha ayathmach",
-		"wa attat cha agra n iwdan"
-
+		"nachin dimsarman dimazighan",
+		"nachin tarwa nadchar",
+		"boqana dijan rabhar dawadar",
+		"anah thamazyida anazadj",
+		"asogas damaynou khamara imazighan",
+		"thillam di alwalidin di familiya a imazighan",
+		"assittimagh atirim marra di rahna",
+		"assogas damaynou",
+		"idanad togha anzar",
+		"anah anghar di sarwan"
     ]
   },
     {
     "id": 5,
     "sentences": [
-		"thawath tharraz",
-		"roh atsad zich",
-		"wich i haffan",
-		"chan khar ohafi thaguit",
-		"mani thzadghad",
-		"arahad danita",
-		"rouh diha gha yammach",
-		"sagh thfawt",
-		"sakhsi thfawt",
-		"nachin d irifiyen"
-
+		"min tannid dwanni annata",
+		"adhar yaddan kar atazzadjad",
+		"thiwacha anafagh nadar",
+		"anira tchama thiwacha",
+		"aryaz yatkammar awar annas",
+		"akkar atazzadjad adhar",
+		"zimarmi rhada",
+		"attijara an bab annas",
+		"attijara thasbah",
+		"rhada wayadji"
     ]
   },
       {
     "id": 6,
     "sentences": [
-		"qim danita",
-		"wassinagh mani rouh nhra",
-		"mich dach aqqan awma",
-		"tanammirt attas",
-		"mani yadja assoq amaqran",
-		"aryazan hajan thammath",
-		"rachjar n rghabath ozghan",
-		"thakkar thimissi di rghabath",
-		"aman doqriran",
-		"hawar kh waman"
-
+		"thfoucht anhara",
+		"anira tchama thiwacha",
+		"wa attari cha di rhid",
+		"wa attah cha gha babach",
+		"rouh atahad atirad tchama",
+		"iwdan yaqsasan rahmo nhara",
+		"zimarmi chak th harchad",
+		"attas zogami wach azrigh",
+		"wa natta cha afrad dinni",
+		"ahouri yojar gha rhid amaqran"
     ]
   },
-  {
+      {
     "id": 7,
     "sentences": [
-		"iwdan tafghan sadjirath",
-		"swas rahmo attas",
-		"tharwa n tamath annagh osind",
-		"isarman d atri",
-		"wa attogath cha awma",
-		"wa itiri gha min takhsad",
-		"qaghak dasagh dinni",
-		"min taguid nhara",
-		"thachid adjina nigh alla",
-		"dinni chan rqahwa"
+		"thafonast thaqqan mlih gha rhid",
+		"iwdan trajan amansi nworar",
+		"rouh kh yaffos nigh roh kh zarmad awma",
+		"ayathma rouhan rabhar idannad",
+		"rabda qaghas wattira cha di tmanyath",
+		"rabhayam annagh mghant attas wadji drous",
+		"thghori nzmana wadji am thghori nzman anni yaadoun",
+		"thghori nzmana thahwan attas",
+		"wanni yakhsan adighar ad yassans ifaq",
+		"ramrach nyida wadji am ramrach nazman"
+    ]
+  },
+      {
+    "id": 8,
+    "sentences": [
+		"thfoucht anhara",
+		"anira tchama thiwacha",
+		"wa attari cha di rhid",
+		"wa attah cha gha babach",
+		"rouh atahad atirad tchama",
+		"iwdan yaqsasan rahmo nhara",
+		"zimarmi chak th harchad",
+		"attas zogami wach azrigh",
+		"wa natta cha afrad dinni",
+		"ahouri yojar gha rhid amaqran"
+    ]
+  },
+
+	
+      {
+    "id": 9,
+    "sentences": [
+		"imahdan tnakkaran zich gha sbah",
+		"idanad ofigh tmanyath di thaqbocht ino",
+		"rahmo yangha attas nyodan asoggasa",
+		"rahmo yajja iwdan snosan di barra",
+		"ijan o hanjar ighaq di rabhar n boyafar",
+		"chan iwadan assawaran di mindi wafahman attas",
+		"wanni ighadja rahna di zmana ghas kochi",
+		"akkar assani atahad atachad",
+		"zimarmi rhada",
+		"rakhbara dajdi khafi"
+    ]
+  },
+	
+  	{
+    "id": 10,
+		    "sentences": [
+		"wanni waghas cha ghana",
+		"tharwa n otachma daysan rfoyon",
+		"izran nazman wadji am izran nyida",
+		"idorar narrif anagh chnan",
+		"arrif annagh",
+		"thammath n imjahdan",
+		"aman hman",
+		"aman samdan attas",
+		"awid aghrom anach",
+		"thiwacha zich khak"
     ]
   }
 ]
