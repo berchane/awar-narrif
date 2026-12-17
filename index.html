@@ -1025,6 +1025,25 @@ async function openParticipant(){
 }
 async function go(v){if(v==='part'&&!consent){$('dlg').showModal();return}if(v==='part'){await openParticipant();return}show(v)}
 document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>go(b.dataset.v));
+// ---- Historique du navigateur : la flèche « retour » change de page sans quitter le site ----
+const showSansHistorique=show;
+let depuisHistorique=false;
+show=function(v){
+ showSansHistorique(v);
+ if(!depuisHistorique&&history.state?.v!==v)history.pushState({v},'','#'+v);
+};
+history.replaceState({v:'home'},'',location.pathname+location.search); // un rechargement revient à l'accueil
+window.addEventListener('popstate',e=>{
+ const actuelle=document.querySelector('.view.on')?.id||'home';
+ // Pendant un enregistrement ou une sauvegarde, le retour est bloqué : on reste sur la page.
+ if(busy||captureActive||captureStarting){history.pushState({v:actuelle},'','#'+actuelle);return}
+ // Si la fenêtre de consentement est ouverte, le retour la ferme simplement.
+ if($('dlg').open){$('dlg').close();history.pushState({v:actuelle},'','#'+actuelle);return}
+ const v=e.state?.v||'home';
+ // La page d'enregistrement n'a de sens qu'avec un paquet chargé.
+ const cible=(v==='part'||v==='merci')&&packet===null?'home':v;
+ depuisHistorique=true;show(cible);depuisHistorique=false;
+});
 $('start').onclick=()=>go('part');$('cs').onchange=e=>$('d-ok').disabled=!e.target.checked;
 $('d-no').onclick=()=>$('dlg').close();$('d-ok').onclick=async()=>{consent=true;$('dlg').close();await openParticipant()};
 ['l1','l2'].forEach(id=>$(id).innerHTML='<i></i>'.repeat(9));
