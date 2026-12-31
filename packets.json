@@ -154,5 +154,66 @@
 		"korijan manis yakka",
 		"chfayach zi rafhamat i yakhwan"
     ]
+  },
+
+  {
+    "id": 11,
+    "sentences": [
+      "zi rabda nachin ammo",
+      "assoq ikharraf zich",
+      "nfaq zich nhara",
+      "thazammit ag watay",
+      "wa attaja cha rhaq annach",
+      "anah anssara alhosima",
+      "zid akidi thachad",
+      "zag fos ghar o fos",
+      "wa charrah cha ayathmach",
+      "wa attat cha agra n iwdan"
+    ]
+  },
+  {
+    "id": 12,
+    "sentences": [
+      "iwdan tafghan sadjirath",
+      "swas rahmo attas",
+      "tharwa n tamath annagh osind",
+      "isarman d atri",
+      "wa attogath cha awma",
+      "wa itiri gha min takhsad",
+      "qaghak dasagh dinni",
+      "min taguid nhara",
+      "thachid adjina nigh alla",
+      "siwar thmazikht"
+    ]
+  },
+  {
+    "id": 13,
+    "sentences": [
+      "dinni chan rqahwa",
+      "thawath tharraz",
+      "roh atsad zich",
+      "wich i haffan",
+      "chan khar ohafi thaguit",
+      "mani thzadghad",
+      "arahad danita",
+      "rouh diha gha yammach",
+      "sagh thfawt",
+      "sakhsi thfawt"
+    ]
+  },
+  {
+    "id": 14,
+    "sentences": [
+      "nachin d'irifiyen",
+      "qim danita",
+      "wassinagh mani irouh nhra",
+      "mich dach aqqan awma",
+      "tanammirt attas",
+      "mani yadja assoq amaqran",
+      "aryazan hajan thammath",
+      "rachjar n rghabath ozghan",
+      "thakkar thimissi di rghabath",
+      "aman doqriran"
+    ]
   }
 ]
