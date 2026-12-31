@@ -314,7 +314,9 @@ main{flex:1;position:relative}
 /* ---------- pied de page ---------- */
 footer{background:var(--night);color:#fff;margin-top:auto}
 .fbar{max-width:1200px;margin:0 auto;padding:52px 28px 28px;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
-.fbrand img.fac{height:96px;width:auto;display:block;margin-bottom:14px}
+/* Le logo occupe la même hauteur que la liste « Contact → Équipe » et démarre à la même ligne que « Contact » */
+.fbrand img.fac{height:130px;width:auto;display:block;margin:32px 0 0}
+@media(max-width:980px){.fbrand img.fac{height:104px;margin:0 0 6px}}
 .fbrand p{color:rgba(255,255,255,.55);font-size:.9rem;max-width:26em}
 .fcol h5{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:14px;font-weight:700}
 .fcol ul{list-style:none;display:grid;gap:12px}
@@ -325,6 +327,7 @@ footer{background:var(--night);color:#fff;margin-top:auto}
 .fcol button{background:none;border:0;color:rgba(255,255,255,.85);padding:0;font-size:.93rem;text-align:left}
 .fcol button:hover{color:#fff;text-decoration:underline}
 .fcol button:disabled{opacity:.4}
+.fcredit{color:rgba(255,255,255,.6)}.fcredit b{color:var(--gold);font-weight:700}
 .flegal{max-width:1200px;margin:0 auto;padding:18px 28px 26px;border-top:1px solid var(--night-line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:rgba(255,255,255,.45);font-size:.82rem}
 
 /* ---------- dialogue de consentement ---------- */
@@ -630,6 +633,11 @@ dialog .row #d-ok:not(:disabled){background:linear-gradient(180deg,var(--sun-2),
 .save-bar div{height:100%;width:0;border-radius:6px;background:linear-gradient(90deg,var(--sun),var(--gold));transition:width .35s var(--ease)}
 .save-n{font-size:.88rem;font-weight:650;font-variant-numeric:tabular-nums}
 @keyframes spin{to{transform:rotate(360deg)}}
+
+#b-play.must-listen{border-color:var(--orange);color:var(--orange);box-shadow:0 0 0 0 rgba(213,68,15,.45);animation:mustListen 1.4s infinite}
+#b-play.playing{background:#fff1e3}
+@keyframes mustListen{50%{box-shadow:0 0 0 9px rgba(213,68,15,0)}}
+@media (prefers-reduced-motion:reduce){#b-play.must-listen{animation:none}}
 </style>
 </head>
 <body>
@@ -646,6 +654,7 @@ dialog .row #d-ok:not(:disabled){background:linear-gradient(180deg,var(--sun-2),
  <symbol id="head" viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0116 0v3M4 15h3v5H4zM17 15h3v5h-3z"/></symbol>
  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
  <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></symbol>
+ <symbol id="team" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="3"/><path d="M6.5 20c0-3.2 2.4-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><circle cx="4.8" cy="9.5" r="2.2"/><path d="M1.5 18.5c0-2.2 1.4-3.8 3.3-3.8"/><circle cx="19.2" cy="9.5" r="2.2"/><path d="M22.5 18.5c0-2.2-1.4-3.8-3.3-3.8"/></symbol>
  <symbol id="lab" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L4.5 18.5A2 2 0 006.2 21.5h11.6a2 2 0 001.7-3L14 9V3"/><path d="M7.5 15h9"/></symbol>
  <symbol id="wave" viewBox="0 0 24 24"><path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 7v10M21 12h0"/></symbol>
  <symbol id="bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0012 3z"/></symbol>
@@ -852,7 +861,7 @@ dialog .row #d-ok:not(:disabled){background:linear-gradient(180deg,var(--sun-2),
    <li><svg><use href="#mail"/></svg><a href="mailto:berchane2026@gmail.com">Contact : berchane2026@gmail.com</a></li>
    <li><svg><use href="#user"/></svg>Directeur de thèse : Pr. Mohamed Hamidi</li>
    <li><svg><use href="#lab"/></svg>Laboratoire : MIASI</li>
-   <li><svg><use href="#lab"/></svg>Equipe : SDIA</li>
+   <li><svg><use href="#team"/></svg>Equipe : SDIA</li>
   </ul></div>
   <div class="fcol"><h5>Le projet</h5><ul>
    <li><button data-v="about">À propos</button></li>
@@ -860,7 +869,7 @@ dialog .row #d-ok:not(:disabled){background:linear-gradient(180deg,var(--sun-2),
    <li><button data-v="privacy">Confidentialité</button></li>
   </ul></div>
  </div>
- <div class="flegal"><span>Faculté des sciences appliquées de Nador – Université Mohammed Premier</span></div>
+ <div class="flegal"><span>Faculté des sciences appliquées de Nador – Université Mohammed Premier</span><span class="fcredit">Réalisé par <b>Berchane</b></span></div>
 </footer>
 
 <div class="saving" id="save-ov" role="alertdialog" aria-modal="true" aria-labelledby="save-t" aria-describedby="save-d" hidden>
@@ -1026,19 +1035,27 @@ async function openParticipant(){
 async function go(v){if(v==='part'&&!consent){$('dlg').showModal();return}if(v==='part'){await openParticipant();return}show(v)}
 document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>go(b.dataset.v));
 // ---- Historique du navigateur : la flèche « retour » change de page sans quitter le site ----
+// Navigation avec l'historique du navigateur. Certains contextes (aperçu intégré / iframe « srcdoc ») interdisent
+// pushState/replaceState (SecurityError) : on ignore alors l'erreur, le site fonctionne sans le bouton « retour ».
+function histSafe(kind,v,force){
+ try{
+  if(kind==='replace')history.replaceState({v},'',location.pathname+location.search);
+  else if(force||history.state?.v!==v)history.pushState({v},'','#'+v);
+ }catch(e){}
+}
 const showSansHistorique=show;
 let depuisHistorique=false;
 show=function(v){
  showSansHistorique(v);
- if(!depuisHistorique&&history.state?.v!==v)history.pushState({v},'','#'+v);
+ if(!depuisHistorique)histSafe('push',v);
 };
-history.replaceState({v:'home'},'',location.pathname+location.search); // un rechargement revient à l'accueil
+histSafe('replace','home'); // un rechargement revient à l'accueil
 window.addEventListener('popstate',e=>{
  const actuelle=document.querySelector('.view.on')?.id||'home';
  // Pendant un enregistrement ou une sauvegarde, le retour est bloqué : on reste sur la page.
- if(busy||captureActive||captureStarting){history.pushState({v:actuelle},'','#'+actuelle);return}
+ if(busy||captureActive||captureStarting){histSafe('push',actuelle,true);return}
  // Si la fenêtre de consentement est ouverte, le retour la ferme simplement.
- if($('dlg').open){$('dlg').close();history.pushState({v:actuelle},'','#'+actuelle);return}
+ if($('dlg').open){$('dlg').close();histSafe('push',actuelle,true);return}
  const v=e.state?.v||'home';
  // La page d'enregistrement n'a de sens qu'avec un paquet chargé.
  const cible=(v==='part'||v==='merci')&&packet===null?'home':v;
@@ -1065,7 +1082,7 @@ function render(){
  ['b-play','b-redo','b-ok'].forEach(i=>$(i).disabled=true);
  $('b-skip').disabled=!finished;$('b-skip').classList.toggle('solid',finished); // comportement d'origine inchangé
  $('b-done').classList.toggle('solid',already&&!finished);
- cur=null;resetBars();setSt(finished?'Votre paquet est enregistré. Vous pouvez passer au suivant.':already?'Vous avez déjà enregistré ce paquet : utilisez « Paquet déjà enregistré » pour passer au suivant.':'Appuyez sur Enregistrer, puis lisez la phrase.');
+ stopListening();$('b-play').classList.remove('must-listen');cur=null;resetBars();setSt(finished?'Votre paquet est enregistré. Vous pouvez passer au suivant.':already?'Vous avez déjà enregistré ce paquet : utilisez « Paquet déjà enregistré » pour passer au suivant.':'Appuyez sur Enregistrer, puis lisez la phrase.');
  if(!finished&&packet!==null)loadRef();
 }
 function loadRef(){
@@ -1109,11 +1126,13 @@ async function stopRecording(){
   $('b-play').disabled=false;$('b-redo').disabled=false;
   const silent=q.peak<.03||q.rmsDb< -55;
   const saturated=q.clip>.01;
-  $('b-ok').disabled=silent||saturated;
+  cur.listened=false;cur.refused=silent||saturated;
+  $('b-ok').disabled=true;                          // Valider reste verrouillé tant que la prise n'a pas été écoutée en entier
+  $('b-play').classList.toggle('must-listen',!cur.refused);
   if(silent)setSt('Aucun son détecté. Vérifiez le micro puis recommencez.',true);
   else if(saturated)setSt('Son saturé : prise refusée. Éloignez-vous du micro et recommencez.',true);
-  else if(q.rmsDb< -42)setSt('Volume faible : rapprochez-vous du micro et réécoutez avant de valider.');
-  else setSt(`WAV PCM 16 bits non compressé, mono ${+(outRate/1000).toFixed(2)} kHz (${cur.duration.toFixed(1)} s). Réécoutez puis validez.`);
+  else if(q.rmsDb< -42)setSt('Volume faible : rapprochez-vous du micro. Écoutez votre prise en entier pour pouvoir valider.');
+  else setSt(`Enregistré (${cur.duration.toFixed(1)} s). Cliquez sur « Réécouter » et écoutez toute la prise pour pouvoir valider.`);
  }catch(e){setRecordingLock(false);$('b-skip').disabled=true;setSt(e.message,true)}
 }
 async function startRecording(){
@@ -1143,8 +1162,24 @@ async function startRecording(){
  finally{captureStarting=false}
 }
 $('mb').onclick=startRecording;
-$('b-play').onclick=()=>cur&&new Audio(cur.url).play();
-$('b-redo').onclick=()=>{if(cur?.url)URL.revokeObjectURL(cur.url);render()};
+let listenAudio=null;
+function stopListening(){if(listenAudio){listenAudio.onended=listenAudio.onerror=null;listenAudio.pause();listenAudio=null}$('b-play').classList.remove('playing')}
+$('b-play').onclick=()=>{
+ if(!cur)return;
+ const take=cur;stopListening();
+ const a=listenAudio=new Audio(take.url);$('b-play').classList.add('playing');
+ if(!take.listened&&!take.refused)setSt('Écoute en cours… Écoutez jusqu\'à la fin pour pouvoir valider.');
+ a.onended=()=>{
+  if(cur!==take)return;                              // la prise a été refaite entre-temps
+  stopListening();
+  if(take.refused)return;
+  take.listened=true;$('b-play').classList.remove('must-listen');$('b-ok').disabled=false;
+  setSt('Prise écoutée. Vous pouvez valider, ou recommencer si elle ne vous convient pas.');
+ };
+ a.onerror=()=>{stopListening();setSt('Lecture impossible. Réessayez en cliquant sur « Réécouter ».',true)};
+ a.play().catch(()=>{stopListening();setSt('Lecture impossible. Réessayez en cliquant sur « Réécouter ».',true)});
+};
+$('b-redo').onclick=()=>{stopListening();if(cur?.url)URL.revokeObjectURL(cur.url);render()};
 async function upload(){
  // Un fichier WAV par phrase. En cas d'échec partiel, reprendre uniquement
  // les phrases non envoyées pour éviter de dupliquer les contributions.
@@ -1200,7 +1235,7 @@ async function finishPacket(){
 }
 $('b-ok').onclick=async()=>{
  if(busy)return;
- if(idx<sentences.length){if(!cur)return;clips.push({id:idx+1,text:sentences[idx],...cur});idx++}
+ if(idx<sentences.length){if(!cur||!cur.listened)return;clips.push({id:idx+1,text:sentences[idx],...cur});idx++}
  if(idx<sentences.length){render();return}
  await finishPacket();
 };
